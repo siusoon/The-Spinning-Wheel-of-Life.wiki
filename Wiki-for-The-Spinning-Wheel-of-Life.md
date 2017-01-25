@@ -14,6 +14,7 @@ to run processing: `sudo processing`
 3. adjust the frameRate and speed accordingly (subject to the internet speed as well to get the balance between the running visual and video playback)
 - In the terminal:  Setting the MTU value helps in changing the no of packet delivery 
 `sudo ifconfig eth0 mtu 1200 up`
+- In the browser, go to perference, ucheck allow popup and advertisement
 
 #10 Dec 2016 [Major bug fix]
 - Fix the missing ellipse issue, it was the misuse of variable counter in calulating the radius. 
