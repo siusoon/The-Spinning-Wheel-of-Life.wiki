@@ -6,20 +6,20 @@
 `Sat Apr 13 14:49:00 UTC 2013`
 <br> That long number has the following format: MMDDhhmmYY – month month, day day, hour hour, minute minute and year year.
 2. Download processing: 
-`curl https://processing.org/download/install-arm.sh | sudo sh`
-to run processing: `sudo processing`
-> Add Carnivore library under processing / add library / select Carnivore / install  
-> Clone the Spinning Wheel of File folder, need some adjustment:
->>  replace the self ip, use the command `ifconfig`
->> try to run with a youtube playlist at the background
->> adjust the frameRate and speed accordingly (subject to the internet speed as well to get the balance between the running visual and video playback)
+`curl https://processing.org/download/install-arm.sh | sudo sh` <br>
+to run processing: `sudo processing` <br>
+> Add Carnivore library under processing / add library / select Carnivore / install   <br>
+> Clone the Spinning Wheel of File folder, need some adjustment: <br>
+>>  replace the self ip, use the command `ifconfig` <br>
+>> try to run with a youtube playlist at the background <br>
+>> adjust the frameRate and speed accordingly (subject to the internet speed as well to get the balance between the running visual and video playback) <br>
 >> Increase memory in Processing > Preference
 3. Terminal setting
-> In the terminal:  Setting the MTU value helps in changing the no of packet delivery 
-> - Set the screen with no blank screen: sudo nano xxxx (http://3.bp.blogspot.com/-R8-SAfnb7j0/VC-QPEM9mqI/AAAAAAAAB5U/kZVF81zk6mU/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.14.02.png)
+> In the terminal:  Setting the MTU value helps in changing the no of packet delivery <br>
+> - Set the screen with no blank screen: sudo nano xxxx (http://3.bp.blogspot.com/-R8-SAfnb7j0/VC-QPEM9mqI/AAAAAAAAB5U/kZVF81zk6mU/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.14.02.png) <br>
 `sudo ifconfig eth0 mtu 1200 up`
 4. Setting browser
-- In the browser, go to perference, ucheck allow popup and advertisement then to privacy > never accept cookies
+> In the browser, go to perference, ucheck allow popup and advertisement then to privacy > never accept cookies
 
 #10 Dec 2016 [Major bug fix]
 - Fix the missing ellipse issue, it was the misuse of variable counter in calulating the radius. 
@@ -35,7 +35,7 @@ home broadband: (Download Speed: 13163 kbps (1645.4 KB/sec transfer rate))
 3/ Simlar to item 1: sudo /sbin/sysctl vm.drop_caches=3
 4/ Setting MTU value (need to test between 1200-1300): sudo ifconfig wlan0 mtu xxxx up
 - cron job detail: http://geeksterminal.com/clear-cache-memory-cronjob-linux/698/ => [every 5 mins] */5****  /root/clearcache.sh
-- stop running cron job: http://superuser.com/questions/232144/how-to-stop-a-currently-running-cron-job
+->> stop running cron job: http://superuser.com/questions/232144/how-to-stop-a-currently-running-cron-job
 
 #8 Dec 2016 [Fixing code]
 - change to check receiver IP than sender IP (assume only proceed for those packet send from others to local)
