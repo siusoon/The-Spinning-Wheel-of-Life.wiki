@@ -8,6 +8,11 @@ That long number has the following format: MMDDhhmmYY – month month, day day, 
 `curl https://processing.org/download/install-arm.sh | sudo sh`
 to run processing: `sudo processing`
 - Add Carnivore library under processing / add library / select Carnivore / install  
+- Clone the Spinning Wheel of File folder, need some adjustment:
+1. replace the self ip, use the command `ifconfig`
+2. try to run with a youtube playlist at the background
+3. adjust the frameRate and speed accordingly (subject to the internet speed as well to get the balance between the running visual and video playback)
+
 
 #10 Dec 2016 [Major bug fix]
 - Fix the missing ellipse issue, it was the misuse of variable counter in calulating the radius. 
