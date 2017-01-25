@@ -1,5 +1,5 @@
 #25 Jan 2017 [Brand new setup]
-- Browser 3.82 on Pi 3 B + Processing 3.2.3
+- Browser 3.82 on Pi 3 Model B + Processing 3.2.3
 - Setting the date (because it doesn't allow processing installation - certificate problem) >>
 `pi@raspberrypi ~ $ sudo date 0413144913` <br>
 `Sat Apr 13 14:49:00 UTC 2013`
