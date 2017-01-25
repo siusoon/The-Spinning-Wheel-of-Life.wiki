@@ -1,9 +1,11 @@
 #25 Jan 2017 [Brand new setup]
 - Browser 3.82 on Pi 3 B
 - Setting the date (because it doesn't allow processing installation - certificate problem) >>
-`pi@raspberrypi ~ $ sudo date 0413144913`
+`pi@raspberrypi ~ $ sudo date 0413144913` <br>
 `Sat Apr 13 14:49:00 UTC 2013`
-`That long number has the following format: MMDDhhmmYY – month month, day day, hour hour, minute minute and year year.`
+That long number has the following format: MMDDhhmmYY – month month, day day, hour hour, minute minute and year year.
+- Download processing: 
+`curl https://processing.org/download/install-arm.sh | sudo sh`
     
 
 #10 Dec 2016 [Major bug fix]
