@@ -7,7 +7,7 @@ That long number has the following format: MMDDhhmmYY – month month, day day, 
 - Download processing: 
 `curl https://processing.org/download/install-arm.sh | sudo sh`
 to run processing: `sudo processing`
-- Add Carnivore library under processing > add library > select Carnivore > install  
+- Add Carnivore library under processing / add library / select Carnivore / install  
 - 
     
 
