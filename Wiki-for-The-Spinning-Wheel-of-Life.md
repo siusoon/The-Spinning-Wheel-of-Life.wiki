@@ -14,7 +14,7 @@ to run processing: `sudo processing`
 3. adjust the frameRate and speed accordingly (subject to the internet speed as well to get the balance between the running visual and video playback)
 - In the terminal:  Setting the MTU value helps in changing the no of packet delivery 
 `sudo ifconfig eth0 mtu 1200 up`
-- In the browser, go to perference, ucheck allow popup and advertisement
+- In the browser, go to perference, ucheck allow popup and advertisement then to privacy > never accept cookies
 - Increase memory in Processing > Preference
 - Set the screen with no blank screen: sudo nano xxxx (http://3.bp.blogspot.com/-R8-SAfnb7j0/VC-QPEM9mqI/AAAAAAAAB5U/kZVF81zk6mU/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.14.02.png)
 
