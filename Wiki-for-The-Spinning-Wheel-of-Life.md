@@ -15,6 +15,7 @@ to run processing: `sudo processing`
 - In the terminal:  Setting the MTU value helps in changing the no of packet delivery 
 `sudo ifconfig eth0 mtu 1200 up`
 - In the browser, go to perference, ucheck allow popup and advertisement
+- Increase memory in Processing > Preference
 
 #10 Dec 2016 [Major bug fix]
 - Fix the missing ellipse issue, it was the misuse of variable counter in calulating the radius. 
