@@ -19,13 +19,11 @@ to run processing: `sudo processing` <br>
 <br> > In the terminal:  Setting the MTU value helps in changing the no of packet delivery <br>
 > - Set the screen with no blank screen: sudo nano xxxx (http://3.bp.blogspot.com/-R8-SAfnb7j0/VC-QPEM9mqI/AAAAAAAAB5U/kZVF81zk6mU/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.14.02.png) <br>
 `sudo ifconfig eth0 mtu 1200 up` 
-> set cron job for every 10 mins clearning cache <br>
->> add a schedule task by installing 'sudo apt-get install gnome-schedule' <br>
->> run 'crontab -e' <br>
->> follow: http://geeksterminal.com/clear-cache-memory-cronjob-linux/698/
-`*/10 * * * */root/clearcache.sh`
 4. Setting browser
 <br> > In the browser, go to perference, ucheck allow popup and advertisement then to privacy > never accept cookies
+5. Problems >> need to fix
+> can't set cron job because of the sudo thing in the script. 
+> need to check for live music. currently the browser doesn't support html5 video but apparently is getting the live data (but no video and audio)
 
 #10 Dec 2016 [Major bug fix]
 - Fix the missing ellipse issue, it was the misuse of variable counter in calulating the radius. 
