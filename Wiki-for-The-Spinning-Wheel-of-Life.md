@@ -19,7 +19,7 @@ to run processing: `sudo processing` <br>
 > - Set the screen with no blank screen: sudo nano xxxx (http://3.bp.blogspot.com/-R8-SAfnb7j0/VC-QPEM9mqI/AAAAAAAAB5U/kZVF81zk6mU/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.14.02.png) <br>
 `sudo ifconfig eth0 mtu 1200 up`
 4. Setting browser
-> In the browser, go to perference, ucheck allow popup and advertisement then to privacy > never accept cookies
+<br> > In the browser, go to perference, ucheck allow popup and advertisement then to privacy > never accept cookies
 
 #10 Dec 2016 [Major bug fix]
 - Fix the missing ellipse issue, it was the misuse of variable counter in calulating the radius. 
