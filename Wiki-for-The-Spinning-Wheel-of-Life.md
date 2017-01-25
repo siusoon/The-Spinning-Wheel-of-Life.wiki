@@ -1,3 +1,11 @@
+#25 Jan 2017 [Brand new setup]
+- Browser 3.82 on Pi 3 B
+- Setting the date (because it doesn't allow processing installation - certificate problem) >> 
+pi@raspberrypi ~ $ sudo date 0413144913
+Sat Apr 13 14:49:00 UTC 2013
+That long number has the following format: MMDDhhmmYY – month month, day day, hour hour, minute minute and year year.
+
+
 #10 Dec 2016 [Major bug fix]
 - Fix the missing ellipse issue, it was the misuse of variable counter in calulating the radius. 
 - Minor fix on class name from particle system to packet system. It helps for my thinking logic
