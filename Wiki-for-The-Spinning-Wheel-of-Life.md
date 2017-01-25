@@ -8,8 +8,6 @@ That long number has the following format: MMDDhhmmYY – month month, day day, 
 `curl https://processing.org/download/install-arm.sh | sudo sh`
 to run processing: `sudo processing`
 - Add Carnivore library under processing / add library / select Carnivore / install  
-- 
-    
 
 #10 Dec 2016 [Major bug fix]
 - Fix the missing ellipse issue, it was the misuse of variable counter in calulating the radius. 
