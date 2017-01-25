@@ -12,7 +12,8 @@ to run processing: `sudo processing`
 1. replace the self ip, use the command `ifconfig`
 2. try to run with a youtube playlist at the background
 3. adjust the frameRate and speed accordingly (subject to the internet speed as well to get the balance between the running visual and video playback)
-
+- In the terminal:  Setting the MTU value helps in changing the no of packet delivery 
+`sudo ifconfig eth0 mtu 1200 up`
 
 #10 Dec 2016 [Major bug fix]
 - Fix the missing ellipse issue, it was the misuse of variable counter in calulating the radius. 
