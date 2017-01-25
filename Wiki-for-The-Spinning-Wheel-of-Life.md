@@ -17,10 +17,10 @@ to run processing: `sudo processing` <br>
 3. Terminal setting
 > In the terminal:  Setting the MTU value helps in changing the no of packet delivery <br>
 > - Set the screen with no blank screen: sudo nano xxxx (http://3.bp.blogspot.com/-R8-SAfnb7j0/VC-QPEM9mqI/AAAAAAAAB5U/kZVF81zk6mU/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.14.02.png) <br>
-`sudo ifconfig eth0 mtu 1200 up`
-> set cron job for every 10 mins clearning cache 
->> add a schedule task by installing 'sudo apt-get install gnome-schedule'
->> run 'crontab -e' 
+`sudo ifconfig eth0 mtu 1200 up` 
+> set cron job for every 10 mins clearning cache <br>
+>> add a schedule task by installing 'sudo apt-get install gnome-schedule' <br>
+>> run 'crontab -e' <br>
 >> follow: http://geeksterminal.com/clear-cache-memory-cronjob-linux/698/
 `*/10 * * * */root/clearcache.sh`
 4. Setting browser
