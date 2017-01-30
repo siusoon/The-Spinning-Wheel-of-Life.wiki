@@ -18,7 +18,7 @@ to run processing: `sudo processing` <br>
 <br> > force audio via 3.5 audio jack `sudo raspi-config`
 <br> > In the terminal:  Setting the MTU value helps in changing the no of packet delivery 
 `sudo ifconfig eth0 mtu 1200` 
-<br> set no blank screen through `sudo nano xxx` [ref1](http://3.bp.blogspot.com/-R8-SAfnb7j0/VC-QPEM9mqI/AAAAAAAAB5U/kZVF81zk6mU/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.14.02.png) [ref2] (http://4.bp.blogspot.com/-wFgVwBc3NdQ/VC-QgsyqHPI/AAAAAAAAB5c/ESV30RscVRE/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.15.16.png)
+<br> > set no blank screen through `sudo nano xxx` [ref1](http://3.bp.blogspot.com/-R8-SAfnb7j0/VC-QPEM9mqI/AAAAAAAAB5U/kZVF81zk6mU/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.14.02.png) [ref2] (http://4.bp.blogspot.com/-wFgVwBc3NdQ/VC-QgsyqHPI/AAAAAAAAB5c/ESV30RscVRE/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.15.16.png)
 4. Setting browser
 <br> > In the browser, go to perference, ucheck allow popup and advertisement then to privacy > never accept cookies
 5. Problems >> need to fix
