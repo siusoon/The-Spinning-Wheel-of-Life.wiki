@@ -21,8 +21,22 @@ to run processing: `sudo processing` <br>
 <br> > set no blank screen through `sudo nano xxx` [ref1](http://3.bp.blogspot.com/-R8-SAfnb7j0/VC-QPEM9mqI/AAAAAAAAB5U/kZVF81zk6mU/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.14.02.png) [ref2] (http://4.bp.blogspot.com/-wFgVwBc3NdQ/VC-QgsyqHPI/AAAAAAAAB5c/ESV30RscVRE/s1600/Screen%2BShot%2B2014-10-04%2Bat%2B08.15.16.png)
 4. Setting browser
 <br> > In the browser, go to perference, ucheck allow popup and advertisement then to privacy > never accept cookies
-5. Problems >> need to fix
-> can't set cron job because of the sudo thing in the script. 
+<br> > increase the memory via browser's preference (around 300 MB)
+5.Setting up cron job to clear memory and cache
+<br> > create a clearcache script at the home directory `sudo nano clearcache.sh`
+<br> > write this on the file 
+`#!/bin/sh
+sync && echo 3 | sudo tee /proc/sys/vm/drop_caches
+ `
+<br> > set the permission right `sudo chmod 755 clearcache.sh`
+<br> > to set a schedule cron job, go to Terminal  (need to have sudo infront because the command requires root permission)
+`sudo crontab -e`
+<br> > add the cron job, below is for every two mins run the clearcache.sh and then output the log
+`*/2 * * * * /home/clearcache.sh >> /home/cache.log 2>&1`
+<br> > check if the cron job is available
+`sudo crontab -l`
+<br> > check the log file to see if it has been run and scheduled
+6. Problems >> need to fix in future
 > need to check for live music. currently the browser doesn't support html5 video but apparently is getting the live data (but no video and audio)
 
 #10 Dec 2016 [Major bug fix]
