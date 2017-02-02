@@ -1,6 +1,7 @@
 #2 Feb 2017 [memory leakage]
 - although the clearchache is set regularly as a cron job, but still memory decreases quite rapidly.
 - trying out the memory split at pi, see: http://www.htpcguides.com/headless-raspberry-pi-ram-memory-tweak/
+- change from 64 to 32 for GPU
 
 #25 Jan 2017 [Brand new setup]
 - Browser 3.82 on Pi 3 Model B + Processing 3.2.3
