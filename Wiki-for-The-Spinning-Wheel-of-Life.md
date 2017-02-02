@@ -36,6 +36,7 @@ sync && echo 3 | sudo tee /proc/sys/vm/drop_caches
 <br> > check if the cron job is available
 `sudo crontab -l`
 <br> > check the log file to see if it has been run and scheduled
+<br> > to monitor the memory and cache, type `watch -n 1 free -m`
 6. Problems >> need to fix in future
 > need to check for live music. currently the browser doesn't support html5 video but apparently is getting the live data (but no video and audio)
 
