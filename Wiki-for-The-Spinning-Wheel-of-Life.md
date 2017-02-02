@@ -1,3 +1,7 @@
+#2 Feb 2017 [memory leakage]
+- although the clearchache is set regularly as a cron job, but still memory decreases quite rapidly.
+- trying out the memory split at pi, see: http://www.htpcguides.com/headless-raspberry-pi-ram-memory-tweak/
+
 #25 Jan 2017 [Brand new setup]
 - Browser 3.82 on Pi 3 Model B + Processing 3.2.3
 1. Setting the Pi
@@ -32,7 +36,7 @@ sync && echo 3 | sudo tee /proc/sys/vm/drop_caches
 <br> > to set a schedule cron job, go to Terminal  (need to have sudo infront because the command requires root permission)
 `sudo crontab -e`
 <br> > add the cron job, below is for every two mins run the clearcache.sh and then output the log
-`*/2 * * * * /home/clearcache.sh >> /home/cache.log 2>&1`
+`*/5 * * * * /home/clearcache.sh >> /home/cache.log 2>&1`  (adjust from 2-5 min interval to get the optimal)
 <br> > check if the cron job is available
 `sudo crontab -l`
 <br> > check the log file to see if it has been run and scheduled
