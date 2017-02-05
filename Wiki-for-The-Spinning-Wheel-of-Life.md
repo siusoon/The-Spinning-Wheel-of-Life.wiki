@@ -46,7 +46,7 @@ sync && echo 3 | sudo tee /proc/sys/vm/drop_caches
 > need to check for live music. currently the browser doesn't support html5 video but apparently is getting the live data (but no video and audio)
 7. Setup bluetooth mouse and device 
 > 'bluetoothctl' command for connecting device, ref: http://lifehacker.com/everything-you-need-to-set-up-bluetooth-on-the-raspberr-1768482065
-> add this line for auto connect devices, 'sudo nano /etc/rc.local' then 'hciconfig hci0 piscan'
+> for auto connect devices, `sudo nano /etc/rc.local` then add `hciconfig hci0 piscan`
 
 #10 Dec 2016 [Major bug fix]
 - Fix the missing ellipse issue, it was the misuse of variable counter in calulating the radius. 
